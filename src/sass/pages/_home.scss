@@ -1,0 +1,69 @@
+.hero {
+  @include flex-center;
+  min-height: 60vh;
+  background: linear-gradient(135deg, $color-primary, $color-primary-dark);
+  color: $color-white;
+  text-align: center;
+  padding: $spacing-xxl;
+
+  &__content {
+    max-width: 600px;
+  }
+
+  &__title {
+    font-size: 3rem;
+    margin-bottom: $spacing-md;
+
+    @include respond-to('md') {
+      font-size: 4rem;
+    }
+  }
+
+  &__subtitle {
+    font-size: $font-size-large;
+    margin-bottom: $spacing-xl;
+    opacity: 0.9;
+  }
+
+  &__button {
+    @extend .btn;
+    background-color: $color-white;
+    color: $color-primary;
+
+    &:hover {
+      background-color: $color-light;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.about {
+  padding: $spacing-xxl 0;
+  background-color: $color-light;
+
+  &__title {
+    text-align: center;
+    color: $color-dark;
+  }
+
+  &__text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    color: $color-gray;
+  }
+}
+
+.contact {
+  padding: $spacing-xxl 0;
+
+  &__title {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__form {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}

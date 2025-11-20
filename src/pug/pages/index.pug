@@ -1,0 +1,31 @@
+extends ../layouts/base.pug
+
+block append head
+  meta(name="description" content="Página principal de mi proyecto")
+
+block content
+  section.hero
+    .hero__content
+      h1.hero__title Bienvenid@
+      p.hero__subtitle Un proyecto de maquetación con PUG y SASS
+      a.hero__button(href="#about") Conocer más
+
+  section#about.about
+    .container
+      h2.about__title Acerca del Proyecto
+      p.about__text Este es un proyecto de ejemplo para maquetación frontend utilizando PUG como motor de plantillas y SASS como preprocesador CSS.
+
+  section#contact.contact
+    .container
+      h2.contact__title Contacto
+      form.contact__form
+        .form-group
+          label(for="name") Nombre
+          input#name(type="text" name="name" required)
+        .form-group
+          label(for="email") Email
+          input#email(type="email" name="email" required)
+        .form-group
+          label(for="message") Mensaje
+          textarea#message(name="message" rows="5" required)
+        button.btn(type="submit") Enviar

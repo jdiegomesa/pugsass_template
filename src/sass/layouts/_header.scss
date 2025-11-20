@@ -1,0 +1,37 @@
+.header {
+  background-color: $color-white;
+  box-shadow: $box-shadow;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  @include flex-between;
+  padding: $spacing-md $spacing-lg;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  &__logo {
+    a {
+      font-size: $font-size-large;
+      font-weight: 700;
+      color: $color-primary;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    gap: $spacing-lg;
+  }
+
+  &__link {
+    color: $color-dark;
+    font-weight: 500;
+    transition: $transition;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}

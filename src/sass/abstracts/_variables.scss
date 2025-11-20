@@ -1,0 +1,40 @@
+// Colores
+$color-primary: #3498db;
+$color-primary-dark: #2980b9;
+$color-secondary: #2ecc71;
+$color-dark: #2c3e50;
+$color-light: #ecf0f1;
+$color-white: #ffffff;
+$color-black: #000000;
+$color-gray: #95a5a6;
+$color-gray-light: #bdc3c7;
+
+// Tipografía
+$font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-secondary: Georgia, 'Times New Roman', Times, serif;
+
+$font-size-base: 16px;
+$font-size-small: 14px;
+$font-size-large: 18px;
+$font-size-h1: 2.5rem;
+$font-size-h2: 2rem;
+$font-size-h3: 1.75rem;
+
+// Espaciado
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-xxl: 3rem;
+
+// Breakpoints
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// Otros
+$border-radius: 4px;
+$box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+$transition: all 0.3s ease;
